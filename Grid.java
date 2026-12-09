@@ -53,7 +53,6 @@ public class Grid {
 
         // Target total generation: try to meet demand, capped at totalMaxOutput
         // RANDOM net-positive / net-negative behavior
-        // random value between -0.6 and +0.6 (i.e., -60% to +60%)
         double randomFactor = (Math.random() * .10) - 0.05;
         double targetTotalGeneration = totalDemand * (1.0 + randomFactor);
 
